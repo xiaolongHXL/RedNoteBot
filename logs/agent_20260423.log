@@ -1,0 +1,31 @@
+2026-04-23 01:50:10,591 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-23 01:50:10,591 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 给我生成我的使用报告
+2026-04-23 01:50:12,649 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：fill_context_for_report
+2026-04-23 01:50:12,649 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-04-23 01:50:12,650 - agent - INFO - middleware.py:24 - [tool monitor]工具fill_context_for_report调用成功
+2026-04-23 01:50:12,651 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-23 01:50:12,651 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | fill_context_for_report已调用
+2026-04-23 01:50:14,131 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_user_id
+2026-04-23 01:50:14,132 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-04-23 01:50:14,132 - agent - INFO - middleware.py:24 - [tool monitor]工具get_user_id调用成功
+2026-04-23 01:50:14,134 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有5条消息。
+2026-04-23 01:50:14,134 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 1010
+2026-04-23 01:50:15,977 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_current_month
+2026-04-23 01:50:15,977 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-04-23 01:50:15,977 - agent - INFO - middleware.py:24 - [tool monitor]工具get_current_month调用成功
+2026-04-23 01:50:15,978 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有7条消息。
+2026-04-23 01:50:15,978 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 2025-09
+2026-04-23 01:50:19,132 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：fetch_external_data
+2026-04-23 01:50:19,132 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'user_id': '1010', 'month': '2025-09'}
+2026-04-23 01:50:19,134 - agent - INFO - middleware.py:24 - [tool monitor]工具fetch_external_data调用成功
+2026-04-23 01:50:19,135 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有9条消息。
+2026-04-23 01:50:19,135 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | {"特征": "130㎡四居 | 三代同堂 | 通体砖", "效率": "覆盖率:82%\\n手动辅助清扫:3次/天\\n定时清扫使用率:60%", "耗材": "电池衰减:18%\\n边刷寿命:剩余30天", "对比": "大户型中操作便捷性回升至低于同类20%"}
+2026-04-23 01:50:21,105 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-04-23 01:50:21,105 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '扫地机器人电池保养和边刷更换建议'}
+2026-04-23 01:50:24,543 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-04-23 01:50:24,544 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有11条消息。
+2026-04-23 01:50:24,544 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 电池保养建议：避免长时间满电或完全放电存放，长期不用时应将电量保持在50%左右，并定期充电以维持电池活性。边刷更换建议：当边刷出现明显磨损、变形或清洁效果下降时应及时更换，通常每6-12个月更换一次，具体视使用频率和地面状况而定。
+2026-04-23 02:06:23,270 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-23 02:06:23,271 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 你是谁
+2026-04-23 02:08:42,221 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-23 02:08:42,221 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 我刚才问了什么
